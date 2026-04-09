@@ -2,14 +2,14 @@
 %global user prometheus
 %global group prometheus
 
-Name: artifactory_exporter
-Version: 1.16.1
-Release: 1%{?dist}
-Summary: Prometheus exporter for JFrog Artifactory stats.
+Name: iperf3_exporter
+Version: 1.3.1
+Release: 2%{?dist}
+Summary: Prometheus exporter for iPerf3 probing.
 License: ASL 2.0
-URL:     https://github.com/peimanja/artifactory_exporter
+URL:     https://github.com/edgard/iperf3_exporter
 
-Source0: https://github.com/peimanja/artifactory_exporter/releases/download/v%{version}/%{name}-v%{version}-linux-amd64.tar.gz
+Source0: https://github.com/edgard/iperf3_exporter/releases/download/%{version}/%{name}-%{version}-linux-amd64.tar.gz
 Source1: %{name}.unit
 Source2: %{name}.default
 
@@ -17,10 +17,10 @@ Source2: %{name}.default
 Requires(pre): shadow-utils
 
 %description
-Collects metrics about an Artifactory system
+The iPerf3 exporter allows iPerf3 probing of endpoints.
 
 %prep
-%setup -q -D -c %{name}-v%{version}-linux-amd64
+%setup -q -n %{name}-%{version}-linux-amd64
 
 %build
 /bin/true
@@ -54,5 +54,5 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Apr 02 2026 Ivan Garcia <igarcia@cloudox.org> - 1.16.1
-- Initial packaging for the 1.16.1 branch
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.31.1
+- Initial packaging for the 1.31.1 branch
