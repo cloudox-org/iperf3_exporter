@@ -4,8 +4,8 @@
 
 Name: iperf3_exporter
 Version: 1.3.1
-Release: 2%{?dist}
-Summary: Prometheus exporter for iPerf3 probing.
+Release: 3%{?dist}
+Summary: Prometheus exporter for iPerf3 probing
 License: ASL 2.0
 URL:     https://github.com/edgard/iperf3_exporter
 
@@ -54,5 +54,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.31.1
-- Initial packaging for the 1.31.1 branch
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.3.1-3
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.3.1-2
+- Initial packaging for the 1.3.1 branch
